@@ -1,0 +1,473 @@
+{
+  "hub": "tech",
+  "generated": "2026-12-11",
+  "counts": {
+    "migrated": 22,
+    "merged": 28,
+    "pending": 21
+  },
+  "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
+  "items": [
+    {
+      "old_path": "oriz-site/src/content/library/technology/backend-apis/reliable-apis/01-http-status-codes.md",
+      "old_url_guess": "/technology/backend-apis/http-status-codes/",
+      "new_slug": "http-status-codes",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/backend-apis/reliable-apis/02-secure-api-design.md",
+      "old_url_guess": "/technology/backend-apis/secure-api-design/",
+      "new_slug": "secure-api-design",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/backend-apis/reliable-apis/03-backend-reliability-budget.md",
+      "old_url_guess": "/technology/backend-apis/backend-reliability-budget/",
+      "new_slug": "backend-reliability-budget",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/backend-apis/reliable-apis/04-caching-strategies-and-invalidation.md",
+      "old_url_guess": "/technology/backend-apis/caching-strategies-and-invalidation/",
+      "new_slug": "caching-strategies-and-invalidation",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/computer-science/algorithms/01-diff-algorithms.md",
+      "old_url_guess": "/technology/computer-science/diff-algorithms/",
+      "new_slug": "diff-algorithms",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/computer-science/distributed-systems/01-consensus-and-replication.md",
+      "old_url_guess": "/technology/computer-science/consensus-and-replication/",
+      "new_slug": "consensus-and-replication",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/data-storage/indexing-and-access-paths/01-database-indexing-internals.md",
+      "old_url_guess": "/technology/data-storage/database-indexing-internals/",
+      "new_slug": "database-indexing-internals",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/data-storage/sql-and-data/01-json-formatting-and-validation.md",
+      "old_url_guess": "/technology/data-storage/json-formatting-and-validation/",
+      "new_slug": "json-formatting-and-validation",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/data-storage/sql-and-data/02-reading-sql-queries.md",
+      "old_url_guess": "/technology/data-storage/reading-sql-queries/",
+      "new_slug": "reading-sql-queries",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/data-storage/transactions-and-consistency/01-mvcc-and-isolation-levels.md",
+      "old_url_guess": "/technology/data-storage/mvcc-and-isolation-levels/",
+      "new_slug": "mvcc-and-isolation-levels",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/developer-craft/git-and-history/01-git-merge-vs-rebase.md",
+      "old_url_guess": "/technology/developer-craft/git-merge-vs-rebase/",
+      "new_slug": "git-merge-vs-rebase",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/developer-craft/scheduling/01-cron-expressions-guide.md",
+      "old_url_guess": "/technology/developer-craft/cron-expressions-guide/",
+      "new_slug": "cron-expressions-guide",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/developer-craft/text-and-diagrams/01-base64-is-not-encryption.md",
+      "old_url_guess": "/technology/developer-craft/base64-is-not-encryption/",
+      "new_slug": "base64-is-not-encryption",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/developer-craft/text-and-diagrams/02-diagramming-with-mermaid.md",
+      "old_url_guess": "/technology/developer-craft/diagramming-with-mermaid/",
+      "new_slug": "diagramming-with-mermaid",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/networking/core-protocols/01-dns-resolution-internals.md",
+      "old_url_guess": "/technology/networking/dns-resolution-internals/",
+      "new_slug": "dns-resolution-internals",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/networking/core-protocols/02-tls-handshake-and-trust.md",
+      "old_url_guess": "/technology/networking/tls-handshake-and-trust/",
+      "new_slug": "tls-handshake-and-trust",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/networking/ip-addressing/01-ipv4-subnetting-guide.md",
+      "old_url_guess": "/technology/networking/ipv4-subnetting-guide/",
+      "new_slug": "ipv4-subnetting-guide",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/programming/typescript/01-typescript-type-system.md",
+      "old_url_guess": "/technology/programming/typescript-type-system/",
+      "new_slug": "typescript-type-system",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/technology/web-development/static-web/01-static-json-apis-on-github-pages.md",
+      "old_url_guess": "/technology/web-development/static-json-apis-on-github-pages/",
+      "new_slug": "static-json-apis-on-github-pages",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/ai-data/data-engineering/python-data/01-python-data-workflows.md",
+      "old_url_guess": "/ai-data/data-engineering/python-data-workflows/",
+      "new_slug": "python-data-workflows",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/design-accessibility/color-accessibility/color-and-contrast/01-css-color-formats.md",
+      "old_url_guess": "/design-accessibility/color-accessibility/css-color-formats/",
+      "new_slug": "css-color-formats",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/01-digital-arrest-scam-playbook.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/digital-arrest-scam-playbook/",
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "oriz-blog-gov also merged this into its cyber-fraud guide; canonical consumer how-to lives in tech/scams-and-fraud per the taxonomy"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/02-kyc-expiry-call-fraud.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/kyc-expiry-call-fraud/",
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "oriz-blog-gov also merged this into its cyber-fraud guide; canonical consumer how-to lives in tech/scams-and-fraud per the taxonomy"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/03-apk-file-whatsapp-forward-scam.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/apk-file-whatsapp-forward-scam/",
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "oriz-blog-gov also merged this into its cyber-fraud guide; canonical consumer how-to lives in tech/scams-and-fraud per the taxonomy"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/04-fake-customer-care-numbers-google-ads.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/fake-customer-care-numbers-google-ads/",
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "oriz-blog-gov also merged this into its cyber-fraud guide; canonical consumer how-to lives in tech/scams-and-fraud per the taxonomy"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/05-ponzi-anatomy-red-flags-india.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/ponzi-anatomy-red-flags-india/",
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "oriz-blog-gov also merged this into its cyber-fraud guide; canonical consumer how-to lives in tech/scams-and-fraud per the taxonomy"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/scams-fraud/scam-playbooks/06-telegram-stock-tips-groups.md",
+      "old_url_guess": "/law-rights-fraud/scams-fraud/telegram-stock-tips-groups/",
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "oriz-blog-gov also merged this into its cyber-fraud guide; canonical consumer how-to lives in tech/scams-and-fraud per the taxonomy"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/digital-arrest-scam-playbook.md",
+      "old_url_guess": null,
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "duplicate of the oriz-site library scam playbook"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/kyc-expiry-call-fraud.md",
+      "old_url_guess": null,
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "duplicate of the oriz-site library scam playbook"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/apk-file-whatsapp-forward-scam.md",
+      "old_url_guess": null,
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "duplicate of the oriz-site library scam playbook"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/fake-customer-care-numbers-google-ads.md",
+      "old_url_guess": null,
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "duplicate of the oriz-site library scam playbook"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/ponzi-anatomy-red-flags-india.md",
+      "old_url_guess": null,
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "duplicate of the oriz-site library scam playbook"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/telegram-stock-tips-groups.md",
+      "old_url_guess": null,
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "duplicate of the oriz-site library scam playbook"
+    },
+    {
+      "old_path": "oriz-site/content/blog/old-laptop-home-server/index.mdx",
+      "old_url_guess": "/blog/old-laptop-home-server/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/old-laptop-home-server/part-1-hardware-os-setup.mdx",
+      "old_url_guess": "/blog/old-laptop-home-server/part-1-hardware-os-setup/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/old-laptop-home-server/part-2-docker-memory-optimization.mdx",
+      "old_url_guess": "/blog/old-laptop-home-server/part-2-docker-memory-optimization/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/old-laptop-home-server/part-3-networking-security.mdx",
+      "old_url_guess": "/blog/old-laptop-home-server/part-3-networking-security/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/old-laptop-home-server/part-5-cost-analysis.mdx",
+      "old_url_guess": "/blog/old-laptop-home-server/part-5-cost-analysis/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-home-server-series/index.mdx",
+      "old_url_guess": "/blog/windows-home-server-series/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-home-server-series/part-1-windows-wsl2-docker.mdx",
+      "old_url_guess": "/blog/windows-home-server-series/part-1-windows-wsl2-docker/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-home-server-series/part-2-cloudflare-proxy-services.mdx",
+      "old_url_guess": "/blog/windows-home-server-series/part-2-cloudflare-proxy-services/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-home-server-series/part-5-cost-analysis-hybrid.mdx",
+      "old_url_guess": "/blog/windows-home-server-series/part-5-cost-analysis-hybrid/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-home-server-series/part-4-automation-monitoring.mdx",
+      "old_url_guess": "/blog/windows-home-server-series/part-4-automation-monitoring/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged",
+      "note": "monitoring and Restic backups folded into section 5; full PowerShell monitor script not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/index.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-1-uninstall-wsl-os-tuning.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-1-uninstall-wsl-os-tuning/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-2-caddy-cloudflare-tunnels.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-2-caddy-cloudflare-tunnels/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-7-multi-subdomain-paas-routing.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-7-multi-subdomain-paas-routing/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-13-vpn-remote-access.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-13-vpn-remote-access/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-20-tco-audit-conclusion.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-20-tco-audit-conclusion/",
+      "new_slug": "old-laptop-home-server-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-3-storage-database-stack.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-3-storage-database-stack/",
+      "new_slug": "self-host-files-ocis-filebrowser-windows",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-5-media-transcoding-jellyfin.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-5-media-transcoding-jellyfin/",
+      "new_slug": "jellyfin-quicksync-home-server",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-8-telegram-bots-webhooks.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-8-telegram-bots-webhooks/",
+      "new_slug": "self-host-telegram-bot-webhooks",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-9-gitops-free-tier-integration.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-9-gitops-free-tier-integration/",
+      "new_slug": "github-webhook-auto-deploy-home-server",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-10-database-object-storage.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-10-database-object-storage/",
+      "new_slug": "postgres-minio-r2-backups-home-server",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-11-sso-analytics.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-11-sso-analytics/",
+      "new_slug": "authelia-umami-self-hosted",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-12-observability-logs.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-12-observability-logs/",
+      "new_slug": "prometheus-grafana-loki-home-server",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-14-photo-storage.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-14-photo-storage/",
+      "new_slug": "self-host-photo-backup",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-15-password-manager.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-15-password-manager/",
+      "new_slug": "keepassxc-webdav-sync",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-16-cron-schedulers.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-16-cron-schedulers/",
+      "new_slug": "windows-task-scheduler-cron-alerts",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-17-link-shorteners.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-17-link-shorteners/",
+      "new_slug": "self-host-link-shortener",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-18-email-forwarding-smtp.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-18-email-forwarding-smtp/",
+      "new_slug": "cloudflare-email-routing-alerts",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-19-rss-reader.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-19-rss-reader/",
+      "new_slug": "self-host-rss-reader-miniflux",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-21-error-tracking.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-21-error-tracking/",
+      "new_slug": "self-hosted-error-logging",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-22-status-pages.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-22-status-pages/",
+      "new_slug": "uptime-kuma-status-page",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-23-live-chat.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-23-live-chat/",
+      "new_slug": "self-host-live-chat-widget",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-24-form-builders.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-24-form-builders/",
+      "new_slug": "self-host-form-endpoint",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-25-migration-checklist.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-25-migration-checklist/",
+      "new_slug": "cloud-to-home-server-migration-checklist",
+      "status": "pending",
+      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/2026-07-02-typescript-7-rc-10x-faster/index.mdx",
+      "old_url_guess": "/blog/2026-07-02-typescript-7-rc-10x-faster/",
+      "new_slug": "typescript-7-native-compiler-guide",
+      "status": "migrated",
+      "note": "rewritten: 7.0 is now GA (8 July 2026); unverified claims removed"
+    },
+    {
+      "old_path": "oriz-site/content/blog/distributed-systems-lessons-tcs.mdx",
+      "old_url_guess": "/blog/distributed-systems-lessons-tcs/",
+      "new_slug": "backend-reliability-budget",
+      "status": "pending",
+      "note": "222-word note; fold its event-driven, circuit-breaker and observability points into backend-reliability-budget"
+    },
+    {
+      "old_path": "oriz-site/content/blog/2026-06-22-hello-oriz/index.mdx",
+      "old_url_guess": "/blog/2026-06-22-hello-oriz/",
+      "new_slug": "about-oriz",
+      "status": "pending",
+      "note": "site meta post; belongs on the oriz.in about page, not a hub post; owner to decide"
+    },
+    {
+      "old_path": "oriz-site/content/blog/welcome.mdx",
+      "old_url_guess": "/blog/welcome/",
+      "new_slug": "about-oriz",
+      "status": "pending",
+      "note": "site meta post for the old blog; owner to decide"
+    }
+  ]
+}
