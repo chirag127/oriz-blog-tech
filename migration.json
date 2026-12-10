@@ -3,8 +3,8 @@
   "generated": "2026-12-11",
   "counts": {
     "migrated": 24,
-    "merged": 45,
-    "pending": 2
+    "merged": 47,
+    "pending": 0
   },
   "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
   "items": [
@@ -458,16 +458,16 @@
     {
       "old_path": "oriz-site/content/blog/2026-06-22-hello-oriz/index.mdx",
       "old_url_guess": "/blog/2026-06-22-hello-oriz/",
-      "new_slug": "about-oriz",
-      "status": "pending",
-      "note": "site meta post; belongs on the oriz.in about page, not a hub post; owner to decide"
+      "new_slug": "rss-atom-json-feed-static-blog",
+      "status": "merged",
+      "note": "technical parts (Markdown-in-repo MDX blog, RSS/Atom/JSON Feed outputs, inline embeds) rewritten as a feeds guide; out-of-date site history (package and app counts, old framework) dropped; a current site description belongs on the oriz.in about page"
     },
     {
       "old_path": "oriz-site/content/blog/welcome.mdx",
       "old_url_guess": "/blog/welcome/",
-      "new_slug": "about-oriz",
-      "status": "pending",
-      "note": "site meta post for the old blog; owner to decide"
+      "new_slug": "rss-atom-json-feed-static-blog",
+      "status": "merged",
+      "note": "feeds, click-to-load embeds and comments, and Markdown-in-repo points merged into the feeds guide; old domain, placeholder Gist and fleet history dropped as out of date"
     }
   ]
 }
