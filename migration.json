@@ -2,9 +2,9 @@
   "hub": "tech",
   "generated": "2026-12-11",
   "counts": {
-    "migrated": 23,
-    "merged": 28,
-    "pending": 20
+    "migrated": 24,
+    "merged": 32,
+    "pending": 15
   },
   "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
   "items": [
@@ -318,16 +318,16 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-3-storage-database-stack.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-3-storage-database-stack/",
-      "new_slug": "self-host-files-ocis-filebrowser-windows",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "self-host-file-sync-photo-backup",
+      "status": "merged",
+      "note": "OCIS, FileBrowser and PocketBase sections rewritten OS-neutral; Immich and Syncthing added"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-5-media-transcoding-jellyfin.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-5-media-transcoding-jellyfin/",
       "new_slug": "jellyfin-quicksync-home-server",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "status": "migrated",
+      "note": "rewritten for Linux and Windows; Tailscale-first remote playback to respect Cloudflare terms"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-8-telegram-bots-webhooks.mdx",
@@ -346,9 +346,9 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-10-database-object-storage.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-10-database-object-storage/",
-      "new_slug": "postgres-minio-r2-backups-home-server",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "self-host-postgres-r2-backups-migration",
+      "status": "merged",
+      "note": "MinIO replaced with 2025 status warning and alternatives; Restic to R2 free tier"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-11-sso-analytics.mdx",
@@ -367,9 +367,9 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-14-photo-storage.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-14-photo-storage/",
-      "new_slug": "self-host-photo-backup",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "self-host-file-sync-photo-backup",
+      "status": "merged",
+      "note": "mobile camera sync folded in; lossy PowerShell recompression loop dropped"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-15-password-manager.mdx",
@@ -437,9 +437,9 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-25-migration-checklist.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-25-migration-checklist/",
-      "new_slug": "cloud-to-home-server-migration-checklist",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "self-host-postgres-r2-backups-migration",
+      "status": "merged",
+      "note": "migration phases and maintenance checklist folded in"
     },
     {
       "old_path": "oriz-site/content/blog/2026-07-02-typescript-7-rc-10x-faster/index.mdx",
