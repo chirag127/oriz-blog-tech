@@ -3,8 +3,8 @@
   "generated": "2026-12-11",
   "counts": {
     "migrated": 24,
-    "merged": 32,
-    "pending": 15
+    "merged": 45,
+    "pending": 2
   },
   "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
   "items": [
@@ -332,16 +332,16 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-8-telegram-bots-webhooks.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-8-telegram-bots-webhooks/",
-      "new_slug": "self-host-telegram-bot-webhooks",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-webhooks-gitops-cron-email",
+      "status": "merged",
+      "note": "secret_token header verification with constant-time compare"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-9-gitops-free-tier-integration.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-9-gitops-free-tier-integration/",
-      "new_slug": "github-webhook-auto-deploy-home-server",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-webhooks-gitops-cron-email",
+      "status": "merged",
+      "note": "HMAC verification, allowlist, lockfile; shell injection guardrails added"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-10-database-object-storage.mdx",
@@ -353,16 +353,16 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-11-sso-analytics.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-11-sso-analytics/",
-      "new_slug": "authelia-umami-self-hosted",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-auth-monitoring-logs-status",
+      "status": "merged",
+      "note": "Authelia via Caddy forward_auth; Umami on shared Postgres"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-12-observability-logs.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-12-observability-logs/",
-      "new_slug": "prometheus-grafana-loki-home-server",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-auth-monitoring-logs-status",
+      "status": "merged",
+      "note": "Promtail (EOL 2 March 2026) replaced with Grafana Alloy"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-14-photo-storage.mdx",
@@ -381,58 +381,58 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-16-cron-schedulers.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-16-cron-schedulers/",
-      "new_slug": "windows-task-scheduler-cron-alerts",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-webhooks-gitops-cron-email",
+      "status": "merged",
+      "note": "wrapper pattern for systemd timers and Task Scheduler with failure alerts"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-17-link-shorteners.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-17-link-shorteners/",
-      "new_slug": "self-host-link-shortener",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-small-web-apps-rss-links-forms",
+      "status": "merged",
+      "note": "302 over 301, URL scheme validation, admin route protection"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-18-email-forwarding-smtp.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-18-email-forwarding-smtp/",
-      "new_slug": "cloudflare-email-routing-alerts",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-webhooks-gitops-cron-email",
+      "status": "merged",
+      "note": "Cloudflare Email Routing inbound, Mailrise bound to localhost"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-19-rss-reader.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-19-rss-reader/",
-      "new_slug": "self-host-rss-reader-miniflux",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-small-web-apps-rss-links-forms",
+      "status": "merged",
+      "note": "Miniflux with Fever and Google Reader API sync"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-21-error-tracking.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-21-error-tracking/",
-      "new_slug": "self-hosted-error-logging",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-auth-monitoring-logs-status",
+      "status": "merged",
+      "note": "structured JSON logs and batched alerts"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-22-status-pages.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-22-status-pages/",
-      "new_slug": "uptime-kuma-status-page",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-auth-monitoring-logs-status",
+      "status": "merged",
+      "note": "Uptime Kuma push monitors; external check caveat added"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-23-live-chat.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-23-live-chat/",
-      "new_slug": "self-host-live-chat-widget",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-small-web-apps-rss-links-forms",
+      "status": "merged",
+      "note": "kept as a trade-off section; async form recommended"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-24-form-builders.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-24-form-builders/",
-      "new_slug": "self-host-form-endpoint",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "home-server-small-web-apps-rss-links-forms",
+      "status": "merged",
+      "note": "Turnstile, honeypot, rate limit and XSS escaping added"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-25-migration-checklist.mdx",
@@ -452,8 +452,8 @@
       "old_path": "oriz-site/content/blog/distributed-systems-lessons-tcs.mdx",
       "old_url_guess": "/blog/distributed-systems-lessons-tcs/",
       "new_slug": "backend-reliability-budget",
-      "status": "pending",
-      "note": "222-word note; fold its event-driven, circuit-breaker and observability points into backend-reliability-budget"
+      "status": "merged",
+      "note": "event-driven, circuit breaker and observability points folded into a field notes section; unsourced latency figure dropped"
     },
     {
       "old_path": "oriz-site/content/blog/2026-06-22-hello-oriz/index.mdx",

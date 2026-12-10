@@ -390,6 +390,20 @@ Before a launch, ask:
 
 Reliability is not a product of heroics during incidents. It is a product of small, explicit decisions made before them. A budget makes those decisions visible, and a deadline makes them enforceable.
 
+## Field notes: three habits that keep paying off
+
+These come from working on backend services that handle high request volumes. They are experience, not benchmarks.
+
+- **Move slow side effects off the request path.** Emails, notifications, search indexing and analytics do not need to finish before the user gets a response. Publishing an event to a queue or log (Kafka, a database outbox table, or a managed queue) and handling it in a worker shortens tail latency and isolates failures. The cost is eventual consistency, so the UI must show "processing" honestly.
+- **Use circuit breakers on dependencies that fail slowly.** A breaker that opens after a run of timeouts and retries after a cool-down stops one sick dependency from tying up every worker thread. Pair it with the deadlines and bounded retries above, or it only hides the problem.
+- **Observability before optimisation.** Metrics, traces and structured logs for the main journeys should exist before anyone tunes a cache or adds a service. Without them, every incident review starts with guesses.
+
+## Related
+
+- [Caching strategies and invalidation](/blog/caching-strategies-and-invalidation/)
+- [Consensus and replication](/blog/consensus-and-replication/)
+- [Home server security, monitoring, logs and status pages](/blog/home-server-auth-monitoring-logs-status/)
+
 ## What changed from the old posts
 
-This post moved from the ORIZ.IN library (`src/content/library/technology/backend-apis/reliable-apis/03-backend-reliability-budget.md`). Links to the old `/tools/` pages now point to the oriz.in apps. The body is otherwise the reviewed library text.
+This post moved from the ORIZ.IN library (`src/content/library/technology/backend-apis/reliable-apis/03-backend-reliability-budget.md`). Links to the old `/tools/` pages now point to the oriz.in apps. The body is otherwise the reviewed library text. The short old blog note "Lessons from building distributed systems" (`content/blog/distributed-systems-lessons-tcs.mdx`) is folded into the field notes section; its unsourced "60 percent latency" figure was dropped.
