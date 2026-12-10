@@ -2,9 +2,9 @@
   "hub": "tech",
   "generated": "2026-12-11",
   "counts": {
-    "migrated": 22,
+    "migrated": 23,
     "merged": 28,
-    "pending": 21
+    "pending": 20
   },
   "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
   "items": [
@@ -374,9 +374,9 @@
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-15-password-manager.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-15-password-manager/",
-      "new_slug": "keepassxc-webdav-sync",
-      "status": "pending",
-      "note": "target content/developer-and-web/docker-and-homelab; rewrite as a supporting post linked from old-laptop-home-server-india-guide"
+      "new_slug": "keepassxc-password-sync-across-devices",
+      "status": "migrated",
+      "note": "rewritten under privacy-and-security/passwords-and-passkeys; any sync folder works, WebDAV self-hosting optional; linked from account-security-india-guide"
     },
     {
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-16-cron-schedulers.mdx",
