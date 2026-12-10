@@ -228,13 +228,172 @@ If a phone is lost or stolen, follow [Lost or stolen phone in India](/blog/lost-
 - Encrypt drives that hold ID documents: BitLocker on Windows Pro editions, FileVault-formatted drives on Mac, or an encrypted archive.
 - Old drives and phones you throw away still hold data. Wipe them first, then recycle through an authorised e-waste channel.
 
-## 11. India vs the world
+## 11. Three family setups, worked through
+
+Every family is different, but most fit one of three patterns. Pick the closest and adjust.
+
+### 11.1 An all-Android family of four
+
+- **Phones:** each person turns on Google account backup and Google Photos backup on their own Google account.
+- **Storage:** one person buys a Google One family plan and shares it, instead of four separate small plans. Each member's files stay private; only the storage pool is shared.
+- **WhatsApp:** each phone backs up to its own Google account. Videos are excluded on the phones of people who forward many large videos, to save space.
+- **Home copy:** once a month, one person downloads new photos from each account using Google Takeout or the Google Photos web download, and copies them to the family drive under a folder per person.
+- **Documents:** scanned IDs and certificates go into one shared Drive folder and also onto the family drive.
+
+### 11.2 An all-iPhone family
+
+- **Phones:** iCloud Backup and iCloud Photos on for everyone.
+- **Storage:** an iCloud+ plan shared through Family Sharing.
+- **Home copy:** a Mac or Windows PC with iCloud for Windows downloads the photo library. Once a month, that library is copied to the family drive. On a Mac, Time Machine to an external drive covers the whole computer, including the photo library.
+- **Passwords:** Apple Passwords on each device, protected by the Apple Account's two-factor sign-in.
+
+### 11.3 A mixed family: Android phones, an iPhone, one Windows laptop
+
+This is the most common Indian setup, and the hardest.
+
+- **Phones:** Android phones use Google Photos; the iPhone can also use Google Photos, so that all photos land in one kind of service. That makes the monthly home copy simpler.
+- **Laptop:** File History or a monthly manual copy of Documents, Desktop and Pictures to the family drive.
+- **WhatsApp:** each phone uses its own platform's backup. Cross-platform moves use WhatsApp's own transfer, not the cloud backup.
+- **One owner:** one person in the family is the backup owner. They run the monthly routine and the twice-yearly restore test. Without an owner, backups quietly stop.
+
+| Setup | Cloud copy | Home copy | Who runs it |
+| --- | --- | --- | --- |
+| All Android | Google One family plan | Monthly download to drive | One family member |
+| All iPhone | iCloud+ family plan | Mac or PC library plus drive | One family member |
+| Mixed | Google Photos on all phones | Monthly download to drive | One family member |
+
+## 12. Working out storage needs: an example
+
+Take a family of four with three years of photos.
+
+| Item | Rough size |
+| --- | --- |
+| Photos and videos on four phones | 4 x 40 GB = 160 GB |
+| WhatsApp media across the family | 4 x 10 GB = 40 GB |
+| Laptop documents and downloads | 30 GB |
+| Scanned documents | 2 GB |
+| Total today | about 230 GB |
+| Growth over the next three years (roughly double) | about 460 GB |
+
+<Chart
+  type="bar"
+  title="Example: family backup size today and in three years (GB)"
+  unit="GB"
+  data={[
+    { label: "Phone photos and videos", value: 160 },
+    { label: "WhatsApp media", value: 40 },
+    { label: "Laptop files", value: 30 },
+    { label: "Scanned documents", value: 2 },
+    { label: "Total in 3 years (approx.)", value: 460 }
+  ]}
+/>
+
+These are example numbers, not measurements. Your own numbers will differ. What the example shows is the shape of the problem: photos and videos are most of it, so decisions about video backup and quality matter far more than documents.
+
+Ways to bring the number down without losing anything important:
+
+- Delete duplicate forwards and memes from WhatsApp media before backing up.
+- Exclude WhatsApp videos from the cloud backup if most are forwards.
+- Keep original quality for family photos, but delete blurry duplicates and screenshots you no longer need.
+- Keep very large videos, such as wedding recordings, on the family drive and a second drive, rather than in the cloud.
+
+## 13. Automating the home copy
+
+A monthly manual copy works, but automation removes the "I forgot" problem.
+
+| Tool | Platform | What it does |
+| --- | --- | --- |
+| File History | Windows | Copies user folders to an external drive on a schedule, with versions |
+| Robocopy | Windows (built in) | Command-line folder mirroring; can be scheduled with Task Scheduler |
+| Time Machine | macOS | Hourly, daily and weekly versions to an external drive |
+| rsync | Linux and macOS | Efficient folder copies that transfer only changes |
+| FreeFileSync | Windows, macOS, Linux | Free graphical folder sync and mirror tool |
+| Syncthing | All, including Android | Device-to-device folder sync; turn on versioning |
+
+A simple Windows example that copies new and changed files from Pictures to a drive mounted as `E:` and writes a log:
+
+```powershell
+robocopy "$env:USERPROFILE\Pictures" "E:\Family-Backup\Photos" /E /XO /R:1 /W:1 /LOG+:"E:\Family-Backup\copy-log.txt"
+```
+
+`/E` copies subfolders, `/XO` skips files that are older than the copy already on the drive, and the log shows what happened. Do not use `/MIR` on a backup drive unless you understand it: it deletes files on the drive that you deleted on the laptop, which turns a backup into a sync.
+
+If you build a home server, it can pull phone photos automatically and send an encrypted copy offsite. See [Self-host file sync and photo backup](/blog/self-host-file-sync-photo-backup/) and [Self-hosted PostgreSQL and R2 backups](/blog/self-host-postgres-r2-backups-migration/).
+
+<ToolLink app="dev-tools" tool="cron" label="Plan a backup schedule and check its next run times on your device" />
+
+## 14. Ransomware and the offline copy
+
+Ransomware encrypts every file it can reach and demands payment. It can reach:
+
+- the laptop's own drive,
+- any drive plugged in at the time,
+- network shares and synced cloud folders, which then sync the encrypted files.
+
+It cannot reach a drive that sits unplugged in a drawer. That is why the monthly routine ends with unplugging the drive. Cloud services with version history can also roll files back, but restoring thousands of files that way is slow and not always complete.
+
+For small offices and shops, which ransomware targets more than homes:
+
+- Keep two drives and rotate them: one at the office, one at the owner's home.
+- Keep accounting data (Tally, GST records) in that rotation. Losing GST invoices can mean penalties, not just inconvenience.
+- Do not use the same admin password on every office PC.
+- Keep Windows supported and updated; see [Windows 10 after end of support](/blog/windows-10-end-of-support-options/).
+
+## 15. If you lose access to your cloud account
+
+A locked Google or Apple account can feel like losing everything at once. Prevent it:
+
+- Keep the recovery phone number and email current.
+- Store recovery codes on paper.
+- Add a second passkey or security key.
+- Never reuse the cloud account's password anywhere.
+
+If it happens:
+
+1. Use only the official account recovery page. Search results and social media "helpers" are often scams.
+2. Try recovery from a device and network you have used before; that helps the provider recognise you.
+3. Answer recovery questions as fully as you can.
+4. While you wait, your home drive copy is your lifeline. This is the moment it pays for itself.
+
+The full account protection plan is in [Account security in India](/blog/account-security-india-guide/).
+
+## 16. Important documents: DigiLocker plus your own copy
+
+Many Indian documents now exist in two forms: the paper original and a digital copy issued by the department itself.
+
+- **DigiLocker** holds documents issued directly by departments, such as driving licences, vehicle registration, some marksheets and Aadhaar. Documents issued into DigiLocker by the issuing department are treated as equivalent to originals under the Information Technology rules for digital lockers, and many offices accept them.
+- **Your own scans** cover everything DigiLocker does not: property papers, insurance policies, medical records, rent agreements, old certificates.
+
+A sensible approach:
+
+1. Pull every document DigiLocker can fetch for each family member.
+2. Scan the rest at 150 to 200 dpi in grayscale, as in [Compress and merge PDFs for portal uploads](/blog/compress-merge-pdf-for-uploads-india/).
+3. Store the scans in the `Documents` folder of the family drive and in one cloud folder.
+4. Encrypt that folder, or keep it in an encrypted archive, because it is the most sensitive part of the backup.
+5. Keep paper originals in one fireproof or waterproof pouch, and tell one other family member where it is.
+
+For estate planning and nominee details, which are a legal and money topic, see the family and banking hubs.
+
+## 17. Backups for parents and older relatives
+
+Older relatives often have the most precious photos and the least patience for settings. Make it automatic and check it for them.
+
+- **Turn on backup once, then leave it.** Set up Google Photos or iCloud Photos and the device backup on their phone. Choose Wi-Fi-only backup if their mobile data is limited.
+- **Free up storage for them.** Full phones stop backing up. Clear WhatsApp forwards and duplicate videos every few months, after checking the backup.
+- **Share an album with yourself.** A shared family album means their best photos also sit in your account, which is a second cloud copy.
+- **Add their photos to the family drive** during your own monthly routine.
+- **Keep their account recovery current.** Add your number or email as a recovery option where they agree, and keep their recovery codes in a sealed envelope.
+- **Visit check.** On each visit, open their backup settings and look at the last backup date. It takes one minute.
+
+Explain the scam risk too: a caller who offers to "help back up your phone" and asks for a code or a remote-access app is a fraudster. See [Online fraud and scams in India](/blog/online-fraud-scams-india-guide/).
+
+## 18. India vs the world
 
 - **Cloud first, everywhere.** Most countries now rely on Google and Apple cloud backups, and the same advice applies.
 - **India's twist: storage is the bottleneck, not price per se.** Many Indian families run on phones with 64 GB to 128 GB, share one Google account's storage across Gmail, Photos and WhatsApp, and fill it within a year or two. That makes a family drive copy and a shared family plan more useful here.
 - **Repair culture.** Independent repair shops are common in India and often reset phones. A pre-repair backup habit matters more than in countries where repairs are mostly by appointment at brand stores.
 
-## 12. Common questions
+## 19. Common questions
 
 **Is Google Drive sync a backup?**
 Partly. Drive keeps deleted files in the bin for a while and keeps some version history, but a file you delete and empty from the bin is gone. A monthly drive copy covers that gap.

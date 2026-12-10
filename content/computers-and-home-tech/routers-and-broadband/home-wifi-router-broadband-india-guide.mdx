@@ -122,6 +122,45 @@ What it means for you: Wi-Fi 6E and Wi-Fi 7 routers sold in India can use part o
 
 Most routers can put all bands under one network name ("band steering"). If a smart device will not connect, temporarily create a 2.4 GHz-only network for its setup.
 
+### Router specs that matter, and ones that do not
+
+Router boxes are covered in big numbers. Most of them describe the total of all bands added together under perfect lab conditions, which no single phone will ever see.
+
+| Spec on the box | What it really means | How much to care |
+| --- | --- | --- |
+| "AX3000" or "BE9300" | Sum of the maximum link rates of all bands | Little; compare within a brand at most |
+| Wi-Fi generation (5, 6, 6E, 7) | Which standard it speaks | Moderate; Wi-Fi 6 is the sensible floor |
+| Number of antennas or streams | More streams help multi-device homes | Moderate |
+| Gigabit or 2.5 Gbps WAN and LAN ports | Wired speed limit | High if your plan is above 500 Mbps |
+| Mesh and access point mode support | Whether you can grow coverage later | High for bigger homes |
+| Firmware update history | How long the brand keeps patching security holes | High |
+| Processor and RAM | Handles many devices and features without lag | Moderate for busy homes |
+| USB port | Simple printer or drive sharing | Low |
+
+The most useful questions before buying are simple. Does it have gigabit ports? Can it work as part of a mesh or as an access point? Does the brand still release firmware for its models from three or four years ago? Is it sold and serviced officially in India?
+
+### ISP router or your own?
+
+| | ISP router or ONT combo | Your own router |
+| --- | --- | --- |
+| Cost | Usually included, sometimes with a deposit | Extra purchase |
+| Support | ISP fixes it when it fails | You manage it; ISP supports only the line |
+| Wi-Fi quality | Often basic | Choose for your home's size |
+| Firmware updates | Controlled by the ISP | Controlled by you and the brand |
+| Settings | Some are locked | Full control |
+
+A good middle path for many homes is to keep the ISP box for the fibre connection and add your own access point or mesh for Wi-Fi coverage. That keeps the ISP responsible for the line while you control the part that decides how fast each room feels.
+
+### When to replace a router
+
+- It no longer gets firmware updates from the brand.
+- It supports only WEP, WPA or TKIP security.
+- It has only 100 Mbps ports and your plan is faster.
+- It restarts often, runs hot, or drops devices even after a reset.
+- Your devices are mostly Wi-Fi 6 or newer and the router is Wi-Fi 4.
+
+Recycle the old one through an authorised channel. See [E-waste in India](/blog/e-waste-recycling-india-guide/).
+
 ## 4. Placement in Indian homes
 
 Indian homes are tough on Wi-Fi: reinforced concrete walls and slabs, steel almirahs, mirrors, water tanks and long corridors.
@@ -157,6 +196,33 @@ flowchart TD
 
 Many society flats have conduits with spare room for a flat Ethernet cable along the skirting. A local electrician can run one for a modest charge. One cable to the far end of a home solves most coverage problems for years.
 
+### Layouts that work, by home type
+
+These are starting points, not measurements. Every building is different, so test with a phone speed test in each room after setup.
+
+| Home | Typical problem | Starting layout |
+| --- | --- | --- |
+| 1BHK or studio | Router placed at the main door | One router, moved to the centre with a short cable from the ONT |
+| 2BHK | Far bedroom and balcony weak | One good router placed centrally, or router plus one access point by cable |
+| 3BHK with a long corridor | Signal drops through two or three walls | Router plus one or two wired access points, or a three-unit mesh |
+| Duplex or independent house | Concrete slab between floors | One unit per floor, linked by Ethernet through a conduit or staircase run |
+| Home office in a separate room | Video calls stutter | A cable straight to the work laptop, or an access point in that room |
+
+### Mesh buying checklist
+
+If you choose mesh:
+
+- **Ethernet ports on every unit**, so you can switch to wired backhaul later.
+- **Wired backhaul support** in the firmware, not just the hardware.
+- **Same brand and generation** for all units; mixing brands rarely works as one mesh.
+- **Local management option**, so you are not dependent on a cloud account to change settings.
+- **Firmware update policy**: check how long the brand has supported older models.
+- **Service in India**, through the brand's own network or authorised partners.
+
+### Powerline and MoCA in Indian homes
+
+Powerline adapters send network signals over your electrical wiring. In Indian homes they work well on some circuits and poorly on others, especially across separate distribution boards, through MCBs and near inverters or stabilisers. If you try them, buy from a seller with an easy return policy and test across the exact two sockets you plan to use. Cable TV coax adapters (MoCA) are rare in India because most homes lack in-wall coax runs.
+
 ## 6. Security settings that matter
 
 1. **Change the router admin password.** Default passwords are often printed on the box or are public.
@@ -172,6 +238,45 @@ Many society flats have conduits with spare room for a flat Ethernet cable along
 <Callout type="warning" title="Fake ISP calls">
 "Your broadband will be disconnected today, install this app to update KYC" is a scam. ISPs do not disconnect you over a phone call that asks for an app install, OTP or payment link. Pay only through the ISP's official app or website. See [Online fraud and scams in India](/blog/online-fraud-scams-india-guide/).
 </Callout>
+
+### Smart home devices on your Wi-Fi
+
+Smart plugs, bulbs, CCTV cameras, video doorbells and smart TVs are small computers. Many get few security updates, and some cheap cameras have weak default settings.
+
+- **Put them on the guest or IoT network** so a compromised device cannot reach your laptops, phone backups or home server.
+- **Change default passwords** on cameras and doorbells, and turn on two-factor sign-in in their apps.
+- **Prefer brands that publish firmware updates** and sell officially in India.
+- **Check what cameras upload.** Many send clips to the brand's cloud. Know where your home footage goes and who can see it.
+- **Turn off UPnP** on the router unless a device truly needs it. UPnP lets devices open ports on your router by themselves.
+- **Position indoor cameras with care** in shared homes. Recording in private areas, or recording neighbours, can raise legal and privacy problems.
+
+Smart home living, such as routines and appliances, is covered in the home hub. This guide covers the network side.
+
+### DNS and parental controls
+
+Your router hands each device a DNS server, which turns names like `example.com` into addresses. By default that is usually your ISP's DNS.
+
+- **Filtering DNS** services can block known malware and phishing domains, and some offer family filters that block adult content. Set one in the router so every device uses it.
+- **Encrypted DNS** (DNS over HTTPS or DNS over TLS) in browsers and phones keeps your lookups private from the local network.
+- **Router parental controls** can pause the internet for a child's device at bedtime or block categories. They work best together with device-level controls such as Google Family Link or Apple Screen Time.
+
+If you want to understand DNS deeply, read [DNS resolution internals](/blog/dns-resolution-internals/).
+
+### Your router's admin page
+
+Most routers are managed at an address such as `192.168.1.1` or `192.168.0.1`, or through the brand's app. Spend ten minutes there:
+
+| Setting | What to set |
+| --- | --- |
+| Admin password | Long and unique; not the Wi-Fi password |
+| Wi-Fi security | WPA3, or WPA2/WPA3 mixed, or WPA2-AES |
+| Network name (SSID) | Anything that does not reveal your flat number or name |
+| Firmware | Latest; automatic updates on |
+| WPS | Off |
+| UPnP | Off unless needed |
+| Remote management | Off |
+| Guest network | On, with its own password, isolated from the main network |
+| DHCP reservations | Fixed local addresses for a home server, printer or NAS |
 
 ## 7. Power cuts and a small UPS
 
@@ -205,6 +310,18 @@ See [Turn an old laptop into a home server](/blog/old-laptop-home-server-india-g
 6. **Change the Wi-Fi channel** on 2.4 GHz if many neighbours are on the same one, or let the router pick automatically.
 
 Keep a note of the dates and speed results. It helps when you complain.
+
+### Reading a speed test properly
+
+| Number | What it means | Good sign |
+| --- | --- | --- |
+| Download | How fast data reaches you | Close to the plan speed when wired |
+| Upload | How fast you send data | Matters for calls, cloud backup and home servers |
+| Ping (latency) | Round-trip time to the test server | Low and steady for calls and games |
+| Jitter | How much ping jumps around | Low; high jitter causes choppy calls |
+| Packet loss | Data that never arrived | Zero or near zero |
+
+Test at different times of day. Evening slowdowns, when the whole building is online, point to congestion at the ISP. A slow result only on Wi-Fi in one room points to coverage. Many phones also cap Wi-Fi speed far below a fast plan, so test with a laptop on a cable before blaming the ISP.
 
 ## 10. Complaining effectively
 

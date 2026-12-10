@@ -95,6 +95,21 @@ Before deploying live chat on a home laptop, weigh the operational reality:
 
 For a personal portfolio or small open-source project, an **asynchronous form endpoint** (section 3) or a direct email/GitHub Issues link beats a half-reliable live chat widget every time. If you genuinely need self-hosted team support chat for a business, run a mature project like **Chatwoot** on a real cloud VPS with uptime guarantees rather than a home laptop.
 
+## 5. Keeping small apps healthy
+
+Small services fail quietly because nobody looks at them. A few habits keep them reliable:
+
+| Habit | How |
+| --- | --- |
+| Back up the data | Include Miniflux's database and the shortener and form SQLite files in the nightly Restic job |
+| Use SQLite's online backup | Copy with `sqlite3 app.db ".backup backup.db"` rather than copying a live file mid-write |
+| Monitor each endpoint | Add an Uptime Kuma check per service; see the monitoring post |
+| Update monthly | New Miniflux releases fix feed parsing and security issues |
+| Rotate logs | Cap log file size so a spam flood cannot fill the disk |
+| Review form submissions | Delete old messages you no longer need; they may contain personal data |
+
+Form submissions are personal data from other people. Keep only what you need, delete the rest on a schedule, and do not share them. India's DPDP rules on companies phase in by May 2027, and good habits now make that easy; see [The DPDP Act and your data rights](/blog/dpdp-act-your-data-rights-india/).
+
 ## India vs the world
 
 Because Indian consumers are accustomed to messaging businesses on WhatsApp and Telegram, a lightweight form that bridges cleanly into your own Telegram notifications — paired with a clear expected response time — gives a better user experience than an always-on chat bubble that goes offline whenever local broadband drops. And for RSS, Miniflux is especially handy for tracking Indian regulatory feeds (RBI press releases, PIB notices, CERT-In advisories) in one quiet place without social media noise.
