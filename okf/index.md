@@ -13,7 +13,7 @@ license: "MIT"
 
 - `content/<category>/<subcategory>/<slug>.mdx`: posts. Post URLs stay flat at `/blog/<slug>/` through the frontmatter `slug`.
 - `migration.json`: every old item that belongs to this hub, with `old_path`, `old_url_guess`, `new_slug` and `status` (`migrated`, `merged` or `pending`). Pending items carry a `note` with the target.
-- Site shell: Next.js 16 static export, `basePath: '/blog/tech'`, served by the assets-only Worker `oriz-blog-tech` (`wrangler.jsonc`, `assets.base_path: '/blog/tech'`). Same structure as the other hubs (copied from oriz-blog-travel), on `@chirag127/layout` 0.2.0.
+- Site shell: Next.js 16 static export, `basePath: '/blog/tech'`, served by the assets-only Worker `oriz-blog-tech` (`wrangler.jsonc`, `assets.base_path: '/blog/tech'`). Same structure as the other hubs (copied from oriz-blog-travel), on `@chirag127/layout` 0.2.1.
 - It renders `<NotAdvice />`, `<Callout type title>` (`note` and `warning` used), `<ToolLink app tool label? />`, `<Chart type title unit data />` (`label`/`value` rows), Mermaid code blocks, GFM tables (focusable scroll regions) and KaTeX math, rendered at build time.
 - Two posts use `$` as a currency sign (`$50`, `$0.17/kWh`). `escapeCurrencyDollars` escapes a `$` before a digit unless it opens a formula-like pair, so content files stay unchanged.
 - FAQ JSON-LD reads `## Common questions` sections whose questions are bold lines (`**Question?**` then the answer).
