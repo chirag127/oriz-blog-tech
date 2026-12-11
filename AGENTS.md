@@ -2,6 +2,14 @@
 
 Static Next.js 16 blog hub served at `https://oriz.in/blog/tech/` from its own assets-only Cloudflare Worker. Read `okf/index.md` first.
 
+## Location
+
+- Repository `chirag127/oriz-blog-tech`, a Git submodule at `hubs/oriz-blog-tech/` inside the blog umbrella `chirag127/oriz-guides`.
+- `oriz-guides` is itself the `guides/` submodule of the top umbrella `chirag127/oriz` (home site, with `apps/` = oriz-apps and `kit/` = oriz-kit).
+- Shared blog assets (`/blog/` index, `/blog/rss.xml`, redirect list builder, cross-hub checks, taxonomy and blog rules) live in `oriz-guides`, not here.
+- The hub builds on its own. It has no relative paths to sibling repos; kit packages come from `vendor/` tarballs.
+- Commit and push here first, then bump the `hubs/oriz-blog-tech` pointer in `oriz-guides`.
+
 ## Stack
 
 - Next.js 16.5.1 App Router with `output: 'export'`, `trailingSlash: true`, `basePath: '/blog/tech'`.
