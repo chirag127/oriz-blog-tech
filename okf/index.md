@@ -13,8 +13,13 @@ license: "MIT"
 
 - `content/<category>/<subcategory>/<slug>.mdx`: posts. Post URLs stay flat at `/blog/<slug>/` through the frontmatter `slug`.
 - `migration.json`: every old item that belongs to this hub, with `old_path`, `old_url_guess`, `new_slug` and `status` (`migrated`, `merged` or `pending`). Pending items carry a `note` with the target.
-- The site shell (Next.js) is built in a later stage in this same repo. It must render the MDX components the posts use: `<NotAdvice />`, `<Callout type title>`, `<ToolLink app tool label />`, `<Chart type title unit data />`, Mermaid code blocks, GFM tables and KaTeX math (`$...$`, `$$...$$`, used by the migrated library articles).
+- Site shell: Next.js 16 static export, `basePath: '/blog/tech'`, served by the assets-only Worker `oriz-blog-tech` (`wrangler.jsonc`, `assets.base_path: '/blog/tech'`). Same structure as the other hubs (copied from oriz-blog-travel), on `@chirag127/layout` 0.2.0.
+- It renders `<NotAdvice />`, `<Callout type title>` (`note` and `warning` used), `<ToolLink app tool label? />`, `<Chart type title unit data />` (`label`/`value` rows), Mermaid code blocks, GFM tables (focusable scroll regions) and KaTeX math, rendered at build time.
+- Two posts use `$` as a currency sign (`$50`, `$0.17/kWh`). `escapeCurrencyDollars` escapes a `$` before a digit unless it opens a formula-like pair, so content files stay unchanged.
+- FAQ JSON-LD reads `## Common questions` sections whose questions are bold lines (`**Question?**` then the answer).
+- YAML reads bare numeric tags such as `1930` as numbers; `lib/schema.ts` turns them into strings.
+- Taxonomy in `lib/taxonomy.ts`: 8 categories, 56 subcategories.
 
 ## Checks
 
-- Every post compiles with `@mdx-js/mdx` 3 plus `remark-gfm`, `remark-math` and `remark-frontmatter`, and has all required frontmatter fields with a path that matches `category`, `subcategory` and `slug`. The shell stage should add this as a CI check.
+- `pnpm content` (also the first step of `pnpm build`) checks frontmatter, taxonomy, folder, slug and MDX compile for every post. `pnpm test`, `pnpm test:e2e` (axe, sidebar rail and peek, 390 px overflow, Pagefind), `pnpm check:budget` (300 KB) and `pnpm check:files` run in CI.

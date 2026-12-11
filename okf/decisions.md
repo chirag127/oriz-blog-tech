@@ -11,7 +11,7 @@ generated:
 
 ## Taxonomy (2026-12-11)
 
-- Hub `tech` = tech, gadgets and digital safety. 8 categories, 58 subcategories, from the 16-hub taxonomy research (blog16/taxonomy.md, round 21).
+- Hub `tech` = tech, gadgets and digital safety. 8 categories, 56 subcategories (8+6+7+7+6+7+7+8 in the taxonomy note), from the 16-hub taxonomy research (blog16/taxonomy.md, round 21).
 - Categories: `devices-and-apps`, `developer-and-web`, `phones-and-wearables`, `computers-and-home-tech`, `smart-buying-india`, `scams-and-fraud`, `privacy-and-security`, `productivity-and-accessibility`.
 - AI tools, coding agents, MCP and local LLMs live in the `ai` hub. General developer skills live here.
 - Phone price bands are subcategories (under 15k, 15k to 30k, 30k to 60k, flagship); finer caps are tags.
