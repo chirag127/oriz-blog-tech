@@ -21,6 +21,7 @@ sources:
   - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040
   - https://cybercrime.gov.in/
   - https://cms.rbi.org.in/
+  - https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3407
 ---
 
 <NotAdvice />
@@ -96,6 +97,25 @@ NPCI's own safety pages repeat the same two points: the PIN is only for payments
 If your UPI app shows a prompt to approve a payment you did not begin at a shop or checkout yourself, decline it. After the October 2025 rule, a request that claims to come from a person is a strong warning sign.
 </Callout>
 
+### The direction test: two questions before any PIN
+
+Every UPI screen that asks for your PIN looks the same, whether you are paying a shop or being tricked. The amount is the biggest thing on screen, but it says nothing about direction. Buttons say "Approve", "Confirm" or "Proceed", not "Pay". Ask two questions instead:
+
+1. **Which account is being debited?** If the screen shows your account as the one money leaves, this is a payment from you.
+2. **Did I start this, at this moment?** If the request came after someone else's message or call, decline.
+
+Declining costs nothing. A request you refuse creates no debit, and a genuine sender can always send money directly without any action from you. Open your own UPI app to look at a pending request; never approve on the basis of a screenshot or a forwarded message.
+
+The stories that come with these prompts repeat: a **refund** you must "accept", a **buyer** paying for something you listed, a small **fee** for a job, loan or "guaranteed-return plan", or a Re 1 **verification** to "check your account is live". Each story explains why the wrong button looks right. Check the screen, not the story.
+
+```mermaid
+flowchart LR
+  A["Message or call:<br/>refund, buyer, fee, verification"] --> B["Prompt or QR in your UPI app"]
+  B --> C{"Your account debited?<br/>Did you start it?"}
+  C -- "Yes and yes" --> D["Pay as planned"]
+  C -- "No or not sure" --> E["Decline. Check in your own app<br/>or call the official number"]
+```
+
 ## 3. Settings that cut the damage
 
 | Setting | Where | What it does |
@@ -131,7 +151,7 @@ Speed matters because 1930 and the banks can try to freeze money in the next acc
 
 RBI's customer liability rules for unauthorised electronic transactions say that when the fraud was not your fault and you report within three working days, your liability is zero. Later reporting raises the cap. The details, and what counts as your fault, are in the [main fraud guide](/blog/online-fraud-scams-india-guide/). Note that a payment you authorised yourself with your PIN, even after being tricked, is often treated differently from an unauthorised one. That is why prevention matters so much for UPI.
 
-If the bank does not resolve your complaint within 30 days, or you are not satisfied, you can complain to the RBI Ombudsman through cms.rbi.org.in.
+If the bank does not resolve your complaint within 30 days, or you are not satisfied, you can complain to the RBI Ombudsman through cms.rbi.org.in. Under the Reserve Bank – Integrated Ombudsman Scheme, 2026, in force from 1 July 2026, you must have complained to the bank first, and you must file within 90 days after the bank's deadline or last reply. Filing is free. Your written complaint and its reference number are what make this possible, so do not rely on a phone call alone.
 
 ## 6. Helping parents and shopkeepers
 
@@ -163,7 +183,8 @@ No. Without the PIN, a UPI payment does not go through. Close the app and block 
 - [Phishing links and fake bank apps](/blog/phishing-links-and-fake-bank-apps-india/)
 - [SIM swap fraud in India](/blog/sim-swap-fraud-india/)
 - [Voice clone and deepfake call scams](/blog/voice-clone-deepfake-call-scams-india/)
+- [OTP fraud and account takeover](/blog/otp-fraud-account-takeover-india/)
 
 ## What changed from the old posts
 
-New post. The old KYC-call and APK playbooks touched on UPI; their material is in the main fraud guide. This post adds the October 2025 NPCI rule and the QR code and screenshot tricks.
+The old KYC-call and APK playbooks touched on UPI; their material is in the main fraud guide. This post adds the October 2025 NPCI rule and the QR code and screenshot tricks. The old Arthanomy article on UPI collect requests is merged here as the two-question direction test, the four cover stories and the 2026 Ombudsman steps; its long Ombudsman paragraph was shortened.

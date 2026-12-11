@@ -24,6 +24,7 @@ sources:
   - https://www.cert-in.org.in/
   - https://sancharsaathi.gov.in/
   - https://uidai.gov.in/en/authentication
+  - https://www.sebi.gov.in/legal/circulars/jan-2024/ease-of-doing-investments-by-investors-facility-of-voluntary-freezing-blocking-of-trading-accounts-by-clients_80597.html
   - https://cybercrime.gov.in/
 ---
 
@@ -283,6 +284,22 @@ Share Aadhaar copies only when needed, and use the masked Aadhaar, which hides t
 - Never install a "support" app at a caller's request. Screen-sharing and remote-access apps let a caller see your PIN and OTP.
 - Turn off international and online card use when you do not need it. Most bank apps have a switch.
 
+### 8.4 Broker, demat and mutual fund accounts
+
+Investment accounts are rarely broken by clever hacking. They are taken over with credentials the broker already trusts: a reused password, a phished OTP, or a reset through an email address someone else controls.
+
+- **Treat the registered email as the master key.** Brokers, depositories and fund houses send resets and confirmations there. Give that mailbox your strongest second factor before anything else.
+- **Use a different password** for the trading account, the demat login and the bank account that settles trades. They sit behind one payout route.
+- **Keep the registered mobile and email current** with every broker, depository and fund house. An old number blocks your own recovery and may help someone else.
+- **Use one known bank account for payouts.** A separate account just for market settlements makes an unexpected change easy to spot and limits the damage if the payout route is redirected.
+- **Turn on login and trade alerts, and read them.** Check contract notes and your NSDL or CDSL statement against what you expect.
+- **Switch off segments you do not use**, such as derivatives or margin, and cancel old mandates and standing instructions.
+- **Know the freeze button.** Under a SEBI circular effective 1 July 2024, brokers must let you freeze online access to your trading account through their published channels. During trading hours they must act within 15 minutes and cancel pending orders. Find your broker's freeze option now, before you need it.
+- **Install broker apps only from the broker's own website link** or the official store listing it points to. See [Fake trading apps and deepfake investment ads](/blog/fake-trading-apps-investment-groups-india/).
+- **Write down the access and recovery details** (broker, depository account, folio numbers, registered contacts) for a trusted family member, kept with your other papers. It helps both after a takeover and if you cannot act yourself.
+
+If you think an investment account was taken over: freeze it with the broker, block the payout bank account, reset email first from a clean device, then report on 1930. The full first-hour plan is in [OTP fraud and account takeover](/blog/otp-fraud-account-takeover-india/).
+
 ## 9. Your phone and computer are part of your accounts
 
 Your accounts are only as safe as the devices that stay signed in to them.
@@ -392,6 +409,7 @@ Do not tap the link. Open the bank's official app or type the address yourself. 
 - [SIM swap fraud in India](/blog/sim-swap-fraud-india/)
 - [Lost or stolen phone in India: block it on CEIR and protect your accounts](/blog/lost-or-stolen-phone-india-ceir/)
 - [Phishing links and fake bank apps](/blog/phishing-links-and-fake-bank-apps-india/)
+- [OTP fraud and account takeover](/blog/otp-fraud-account-takeover-india/)
 - [Online fraud and scams in India: the full guide](/blog/online-fraud-scams-india-guide/)
 
 <ToolLink app="dev-tools" tool="hash" label="Check a file's hash on your device before you trust a download" />
@@ -399,4 +417,5 @@ Do not tap the link. Open the bank's official app or type the address yourself. 
 ## What changed from the old posts
 
 - The old `windows-native-home-server` part 15 (KeePassXC with WebDAV) is now a supporting post linked above, rewritten for current apps and with the self-hosted sync made optional.
-- The rest of this guide is new. It replaces no older article.
+- The old Arthanomy article on security hygiene for investment accounts is merged as section 8.4 (broker, demat and mutual fund accounts), with SEBI's voluntary trading account freeze added. Its illustrative interest-cost calculation was dropped.
+- The rest of this guide is new.

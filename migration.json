@@ -2,8 +2,8 @@
   "hub": "tech",
   "generated": "2026-12-11",
   "counts": {
-    "migrated": 26,
-    "merged": 49,
+    "migrated": 27,
+    "merged": 52,
     "pending": 0
   },
   "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
@@ -496,6 +496,34 @@
       "new_slug": "task-based-part-time-job-scam-india",
       "status": "merged",
       "note": "starter-credit debt, fake internal credit score and the employer and money-flow checks merged; generic 'units' worked example dropped in favour of the existing rupee stages"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/otp-phishing-and-account-takeover.mdx",
+      "old_url_guess": "/arthanomy/library/otp-phishing-and-account-takeover/",
+      "new_slug": "otp-fraud-account-takeover-india",
+      "status": "migrated",
+      "note": "old GitHub Pages project site returns 404 (checked 2026-12-11); relay diagram, 'never asks' table and first-hour table; RBI liability and 2026 Ombudsman steps linked to the pillar"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/reporting-cyber-fraud-and-money-recovery.mdx",
+      "old_url_guess": "/arthanomy/library/reporting-cyber-fraud-and-money-recovery/",
+      "new_slug": "online-fraud-scams-india-guide",
+      "status": "merged",
+      "note": "push-transfer finality, channel can/cannot table, card chargeback note and 2026 Ombudsman steps merged into section 6; unverified 2021-scheme coverage thresholds and the 1,900% arithmetic dropped"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/security-hygiene-for-investment-accounts.mdx",
+      "old_url_guess": "/arthanomy/library/security-hygiene-for-investment-accounts/",
+      "new_slug": "account-security-india-guide",
+      "status": "merged",
+      "note": "merged as section 8.4 (broker, demat and mutual fund accounts) with SEBI voluntary trading account freeze; illustrative freeze-cost calculation dropped"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/upi-collect-request-scams.mdx",
+      "old_url_guess": "/arthanomy/library/upi-collect-request-scams/",
+      "new_slug": "upi-fraud-qr-code-collect-request-india",
+      "status": "merged",
+      "note": "two-question direction test, four cover stories and 2026 Ombudsman steps merged; P2P collect ended 1 October 2025 per NPCI, so the old post's framing was updated"
     }
   ]
 }
