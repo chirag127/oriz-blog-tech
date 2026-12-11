@@ -2,8 +2,8 @@
   "hub": "tech",
   "generated": "2026-12-11",
   "counts": {
-    "migrated": 24,
-    "merged": 47,
+    "migrated": 26,
+    "merged": 49,
     "pending": 0
   },
   "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
@@ -468,6 +468,34 @@
       "new_slug": "rss-atom-json-feed-static-blog",
       "status": "merged",
       "note": "feeds, click-to-load embeds and comments, and Markdown-in-repo points merged into the feeds guide; old domain, placeholder Gist and fleet history dropped as out of date"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/advance-fee-and-recovery-agent-frauds.mdx",
+      "old_url_guess": "/arthanomy/library/advance-fee-and-recovery-agent-frauds/",
+      "new_slug": "recovery-agent-advance-fee-scams-india",
+      "status": "migrated",
+      "note": "old GitHub Pages project site returns 404 (checked 2026-12-11); duplicated 'genuine routes' section collapsed into one table; RBI fictitious-offers caution, 2026 Ombudsman scheme, FTC and Action Fraud comparisons added"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/malicious-trading-apps-and-apk-files.mdx",
+      "old_url_guess": "/arthanomy/library/malicious-trading-apps-and-apk-files/",
+      "new_slug": "fake-trading-apps-investment-groups-india",
+      "status": "migrated",
+      "note": "old GitHub Pages project site returns 404 (checked 2026-12-11); SEBI @valid handles, SEBI Check, FPI scam advisory and voluntary trading account freeze added"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/deepfake-and-impersonation-investment-fraud.mdx",
+      "old_url_guess": "/arthanomy/library/deepfake-and-impersonation-investment-fraud/",
+      "new_slug": "fake-trading-apps-investment-groups-india",
+      "status": "merged",
+      "note": "impersonation stack, out-of-band verification routine and red flags merged into the fake trading apps post; deepfake investment ad row added to voice-clone-deepfake-call-scams-india"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/job-and-task-investment-scams.mdx",
+      "old_url_guess": "/arthanomy/library/job-and-task-investment-scams/",
+      "new_slug": "task-based-part-time-job-scam-india",
+      "status": "merged",
+      "note": "starter-credit debt, fake internal credit score and the employer and money-flow checks merged; generic 'units' worked example dropped in favour of the existing rupee stages"
     }
   ]
 }
