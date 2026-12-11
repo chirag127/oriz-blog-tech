@@ -11,7 +11,7 @@ license: "MIT"
 
 ## Layout
 
-- Repository location (2026-12-11): `chirag127/oriz-blog-tech` is the submodule `hubs/oriz-blog-tech/` of the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz`. Shared blog assets (`/blog/` index, RSS, redirects, cross-hub checks, taxonomy rules) live in `oriz-guides`. The hub has no relative paths to sibling repos.
+- Repository location (2026-12-11): `chirag127/oriz-blog-tech` is the submodule `hubs/oriz-blog-tech/` of the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz-root`. Shared blog assets (`/blog/` index, RSS, redirects, cross-hub checks, taxonomy rules) live in `oriz-guides`. The hub has no relative paths to sibling repos.
 - `content/<category>/<subcategory>/<slug>.mdx`: posts. Post URLs stay flat at `/blog/<slug>/` through the frontmatter `slug`.
 - `migration.json`: every old item that belongs to this hub, with `old_path`, `old_url_guess`, `new_slug` and `status` (`migrated`, `merged` or `pending`). Pending items carry a `note` with the target.
 - Site shell: Next.js 16 static export, `basePath: '/blog/tech'`, served by the assets-only Worker `oriz-blog-tech` (`wrangler.jsonc`, `assets.base_path: '/blog/tech'`). Same structure as the other hubs (copied from oriz-blog-travel), on `@chirag127/layout` 0.2.1.
