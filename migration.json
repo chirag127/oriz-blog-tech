@@ -2,9 +2,10 @@
   "hub": "tech",
   "generated": "2026-12-11",
   "counts": {
-    "migrated": 27,
-    "merged": 52,
-    "pending": 0
+    "migrated": 30,
+    "merged": 61,
+    "pending": 0,
+    "skipped": 1
   },
   "note": "Old repos were read only. Items owned by other hubs (local AI parts of the home-server series to ai; mule accounts and financial crime to gov) are not listed here.",
   "items": [
@@ -524,6 +525,97 @@
       "new_slug": "upi-fraud-qr-code-collect-request-india",
       "status": "merged",
       "note": "two-question direction test, four cover stories and 2026 Ombudsman steps merged; P2P collect ended 1 October 2025 per NPCI, so the old post's framing was updated"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/free-browsers-practical-choice.md",
+      "old_url_guess": null,
+      "new_slug": "free-browser-choice-and-safe-migration",
+      "status": "migrated",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); rewritten with the migration checklist below as one post in devices-and-apps/browsers"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/browser-migration-password-export-safety.md",
+      "old_url_guess": null,
+      "new_slug": "free-browser-choice-and-safe-migration",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); bookmark-first order, CSV export risk table and deletion steps merged as sections 3 to 6"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/free-chrome-extensions-permissions.md",
+      "old_url_guess": null,
+      "new_slug": "browser-extension-safety-guide",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); six-extension starter set and free-plan limits merged as a new section"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/password-manager-recovery-plan.md",
+      "old_url_guess": null,
+      "new_slug": "account-security-india-guide",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); master password vs recovery code vs backup, Bitwarden and KeePassXC recovery merged into 4.3; device-change checklist into section 7"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/free-account-document-security.md",
+      "old_url_guess": null,
+      "new_slug": "account-security-india-guide",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); Bitwarden, KeePassXC, Ente Auth and Cryptomator merged as 4.4; Firefox part covered in free-browser-choice-and-safe-migration"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/free-local-pdf-photo-tools.md",
+      "old_url_guess": null,
+      "new_slug": "compress-merge-pdf-for-uploads-india",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); NAPS2, PDFsam Basic, GIMP and PowerToys Image Resizer merged as the desktop tools section; LibreOffice part in free-office-study-toolkit-offline"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/naps2-searchable-scans.md",
+      "old_url_guess": null,
+      "new_slug": "compress-merge-pdf-for-uploads-india",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); OCR language and searchable PDF steps merged under the desktop tools section"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/free-study-office-toolkit.md",
+      "old_url_guess": null,
+      "new_slug": "free-office-study-toolkit-offline",
+      "status": "migrated",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); rewritten in productivity-and-accessibility/text-and-writing-tools"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/libreoffice-offline-pdf-export.md",
+      "old_url_guess": null,
+      "new_slug": "free-office-study-toolkit-offline",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); export steps merged as section 2"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/free-windows-android-utilities.md",
+      "old_url_guess": null,
+      "new_slug": "free-windows-file-utilities-localsend-7zip-sharex",
+      "status": "migrated",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); rewritten in devices-and-apps/windows"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/localsend-transfer-troubleshooting.md",
+      "old_url_guess": null,
+      "new_slug": "free-windows-file-utilities-localsend-7zip-sharex",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); discovery, firewall port 53317 and failed-transfer steps merged into section 1"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/sharex-local-only-screenshots.md",
+      "old_url_guess": null,
+      "new_slug": "free-windows-file-utilities-localsend-7zip-sharex",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); after-capture task setup, test and screen preparation merged into section 3"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/template.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "skipped",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); authoring template, not a post (\"Unpublished template\"); nothing to migrate"
     }
   ]
 }

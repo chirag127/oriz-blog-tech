@@ -25,6 +25,11 @@ sources:
   - https://sancharsaathi.gov.in/
   - https://uidai.gov.in/en/authentication
   - https://www.sebi.gov.in/legal/circulars/jan-2024/ease-of-doing-investments-by-investors-facility-of-voluntary-freezing-blocking-of-trading-accounts-by-clients_80597.html
+  - https://bitwarden.com/help/two-step-recovery-code/
+  - https://bitwarden.com/help/integrated-authenticator/
+  - https://keepassxc.org/
+  - https://ente.com/auth/
+  - https://cryptomator.org/
   - https://cybercrime.gov.in/
 ---
 
@@ -163,6 +168,28 @@ Your vault is only as safe as its master password and recovery.
 - Write the master password and any recovery key on paper. Keep the paper somewhere safe at home, such as with property papers. Do not save it as a photo in your gallery.
 - Decide who in the family can get into your vault if something happens to you. Some managers have an emergency access feature. Otherwise, a sealed note with a trusted person works.
 
+Three things are often mixed up. The **master password** opens the vault. A **two-step recovery code** helps when you lose your second factor. A **backup** is another copy of the data. Having one does not replace the other two.
+
+- **Bitwarden:** its help page says the two-step recovery code needs your email, your master password and the code. It is not a master-password reset. Using it turns off your two-step methods and makes a new code, so set two-step again afterwards and replace the old record.
+- **KeePassXC:** a copy of the database does not help if you forget the database password. A shortcut is not a backup, and a copy on the same drive does not survive a drive failure. If you use a key file, back that up as well.
+
+Check for loops: if your phone is gone, is your email password only inside the locked vault, and is the vault's second step on that same phone? Keep the recovery information somewhere you can reach without the vault.
+
+### 4.4 A small free setup that you can recover
+
+You need one password manager, an authenticator where a site supports it, and file encryption only if you keep sensitive files in cloud folders. More tools do not mean more safety.
+
+| Job | Free option | Limit to know |
+| --- | --- | --- |
+| Password manager with sync | Bitwarden free plan | Storing TOTP secrets is free; generating codes in Bitwarden needs Premium |
+| Password file you control | KeePassXC | Desktop only; you handle sync and backups yourself |
+| Authenticator codes | Ente Auth | Works offline or with end-to-end encrypted backup; decide which before you rely on it |
+| Encrypt files in cloud folders | Cryptomator desktop | Mobile apps have paid limits; encryption is not a backup |
+
+Practise with a test account and a dummy file first. Lock and unlock the vault. For Cryptomator, put a dummy file in a vault, lock it, unlock it and open the file again before you move real documents into it.
+
+Authenticator codes do not replace a bank's SMS OTP. Never share any code with someone who says they are helping with a refund.
+
 ## 5. Passkeys: the end of most phishing
 
 ### 5.1 How a passkey works
@@ -257,6 +284,14 @@ Do this for your main accounts:
 <Callout type="note" title="A recovery drill">
 Once a year, pretend you lost your phone. Can you sign in to your email from a laptop using only what is in your drawer at home? If not, fix that before it happens for real.
 </Callout>
+
+Before you wipe, sell or trade in a phone or laptop:
+
+1. Open the vault on the new device with the method you plan to use.
+2. Confirm the second step for important accounts works without the old device.
+3. Find your recovery codes without the old device.
+4. Check that important saved entries are present.
+5. Keep the old device until the new setup works.
 
 ## 8. India-specific risks: the number, Aadhaar and UPI
 
@@ -418,4 +453,5 @@ Do not tap the link. Open the bank's official app or type the address yourself. 
 
 - The old `windows-native-home-server` part 15 (KeePassXC with WebDAV) is now a supporting post linked above, rewritten for current apps and with the self-hosted sync made optional.
 - The old Arthanomy article on security hygiene for investment accounts is merged as section 8.4 (broker, demat and mutual fund accounts), with SEBI's voluntary trading account freeze added. Its illustrative interest-cost calculation was dropped.
+- Two unpublished blog-oriz-in drafts are merged: "Make a password-manager recovery plan before you lose your phone" (end of section 4.3 and the device checklist in section 7) and "Protect accounts and documents with five free tools" (section 4.4). Firefox advice from the second draft is in the browser choice post.
 - The rest of this guide is new.

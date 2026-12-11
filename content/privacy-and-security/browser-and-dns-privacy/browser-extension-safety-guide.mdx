@@ -20,6 +20,12 @@ sources:
   - https://support.google.com/chrome/answer/187443
   - https://support.mozilla.org/en-US/kb/tips-assessing-safety-extension
   - https://support.microsoft.com/en-us/microsoft-edge/add-turn-off-or-remove-extensions-in-microsoft-edge-9c0ec68c-2fbc-2f2c-9ff0-bdc76f46b026
+  - https://github.com/uBlockOrigin/uBOL-home
+  - https://bitwarden.com/help/integrated-authenticator/
+  - https://darkreader.org/
+  - https://github.com/gildas-lormeau/SingleFile
+  - https://www.zotero.org/download/
+  - https://joplinapp.org/help/apps/clipper/
 ---
 
 ## In short
@@ -162,6 +168,28 @@ Related advice on fake sites and downloads is in [Phishing links and fake bank a
 5. **Report it** to the store from the extension's listing page.
 6. **Scan the computer** with the built-in security tool, such as Microsoft Defender on Windows.
 
+## A small starter set, one job each
+
+An extension should earn its place by solving a problem you really have. These six free extensions each do one clear job. They are candidates to check, not a list to install in full.
+
+| Job | Candidate | Limit to know |
+| --- | --- | --- |
+| Block unwanted content | uBlock Origin Lite | A separate, Manifest V3 product; not identical to full uBlock Origin |
+| Fill unique passwords | Bitwarden | Storing TOTP keys is free; generating the codes needs Premium or a paid organisation |
+| Dark themes for bright pages | Dark Reader | Can break forms or hide controls on some sites; it is not an eye-strain treatment |
+| Save an offline copy of a page | SingleFile | A saved form page is not proof that you submitted it |
+| Save research references | Zotero Connector | Needs the Zotero desktop app; check the imported title, author and date |
+| Clip pages into notes | Joplin Web Clipper | Needs the Joplin desktop app with its clipper service turned on |
+
+Install each one from the link on the project's own website, so you do not pick up a lookalike clone. Then:
+
+1. Check the publisher and the permissions shown at install.
+2. Narrow site access where the browser allows it, without breaking the feature you need.
+3. Test with public, non-sensitive pages before you use it on signed-in accounts.
+4. If a payment or sign-in page breaks, change the setting for that site only.
+
+For research, start with Zotero Connector and add SingleFile only if offline copies matter. For passwords, set up recovery for the vault before you add more extensions. See [Account security in India](/blog/account-security-india-guide/) for that.
+
 ## Extensions and Manifest V3
 
 Chrome moved all extensions to Manifest V3. Google's timeline says Manifest V2 extensions were disabled for all users on all channels by July 2025, from Chrome 138, and Chrome 139 removed the remaining enterprise exception. Some older ad blockers were replaced by "Lite" versions with fewer filtering options. Firefox continues to support its own extension platform with broader blocking abilities. If an old extension stopped working, look for its Manifest V3 version from the same developer, not a lookalike from someone else.
@@ -190,7 +218,9 @@ Most mobile browsers support few or no extensions. Some do, and the same rules a
 - [Two-factor authentication in India](/blog/two-factor-authentication-guide-india/)
 - [Phishing links and fake bank apps](/blog/phishing-links-and-fake-bank-apps-india/)
 - [KeePassXC password sync across devices](/blog/keepassxc-password-sync-across-devices/)
+- [Pick a free browser and move to it safely](/blog/free-browser-choice-and-safe-migration/)
 
 ## What changed from the old posts
 
-New post. It replaces no older article.
+- New post.
+- The unpublished blog-oriz-in draft "Six free Chrome extensions worth installing for a specific job" is merged as the starter set section, with its free-plan limits kept.
